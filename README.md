@@ -1,5 +1,5 @@
 # 💫 About Me:
-Software Engineer with 2 years of experience designing and building full-stack applications using Java, Spring Boot, React and AWS. <br>Specialized in developing microservices-based enterprise tools and reusable components that reduced manual processing time by 40% and boosted operational efficiency by 30%. Proficient in RESTful API development, containerization with Docker, CI/CD pipelines and relational databases like PostgreSQL and SQL Server.
+Software Engineer with 3+ years of experience designing and building full-stack applications using Java, Spring Boot, React and AWS. <br>Specialized in developing microservices-based enterprise tools and reusable components that reduced manual processing time by 40% and boosted operational efficiency by 30%. Proficient in RESTful API development, containerization with Docker, CI/CD pipelines and relational databases like PostgreSQL and SQL Server.
 
 
 ## 🌐 Socials:
